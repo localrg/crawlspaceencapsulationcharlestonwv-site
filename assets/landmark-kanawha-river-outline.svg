@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 360" role="img" aria-label="Kanawha River valley outline">
+  <g fill="none" stroke="#123c2f" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M28 258c93-96 157-92 245-30 72 51 146 54 232-19 68-58 135-66 226-18 74 39 140 41 239-34" stroke-width="16" opacity="0.18"/>
+    <path d="M45 168c91-73 174-97 263-57 52 23 93 29 154 3 86-36 157-28 233 33 58 47 121 57 251 14" stroke-width="10" opacity="0.14"/>
+    <path d="M62 278h876" stroke-width="8" opacity="0.12"/>
+    <path d="M142 210l84-72 83 72" stroke-width="9" opacity="0.16"/>
+    <path d="M692 199l112-95 112 95" stroke-width="9" opacity="0.14"/>
+  </g>
+</svg>

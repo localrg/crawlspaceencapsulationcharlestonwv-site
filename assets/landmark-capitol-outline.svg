@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="West Virginia capitol dome outline">
+  <g fill="none" stroke="#ffffff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M80 300h740"/>
+    <path d="M150 300V190h135v110"/>
+    <path d="M615 300V190h135v110"/>
+    <path d="M285 300V155h330v145"/>
+    <path d="M330 155c18-86 222-86 240 0"/>
+    <path d="M382 124c28-60 108-60 136 0"/>
+    <path d="M450 61v-37"/>
+    <path d="M422 61h56"/>
+    <path d="M340 300V184"/>
+    <path d="M390 300V184"/>
+    <path d="M440 300V184"/>
+    <path d="M490 300V184"/>
+    <path d="M540 300V184"/>
+    <path d="M178 190h80"/>
+    <path d="M642 190h80"/>
+  </g>
+</svg>

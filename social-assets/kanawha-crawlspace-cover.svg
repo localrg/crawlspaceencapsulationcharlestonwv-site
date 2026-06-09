@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1640" height="924" viewBox="0 0 1640 924" role="img" aria-labelledby="title desc">
+  <title id="title">Kanawha Crawlspace Co. social cover</title>
+  <desc id="desc">Clean cover graphic for Kanawha Crawlspace Co. with local service positioning.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1640" y2="924" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fbfcf8"/>
+      <stop offset="0.55" stop-color="#eef7f0"/>
+      <stop offset="1" stop-color="#dfeee8"/>
+    </linearGradient>
+  </defs>
+  <rect width="1640" height="924" fill="url(#bg)"/>
+  <path d="M-40 706c168-58 286-72 408-42 118 29 196 96 326 102 154 7 234-76 384-77 143-1 228 70 366 67 98-2 174-40 236-78" fill="none" stroke="#c7ddd5" stroke-width="18" stroke-linecap="round" opacity="0.55"/>
+  <path d="M-20 761c156-42 280-47 392-19 128 31 213 90 350 89 145-1 231-70 372-67 126 3 223 59 354 56 91-2 171-28 252-70" fill="none" stroke="#d99a31" stroke-width="7" stroke-linecap="round" opacity="0.48"/>
+  <g transform="translate(150 210) scale(0.52)">
+    <rect width="512" height="512" rx="92" fill="#fbfcf8"/>
+    <rect x="68" y="68" width="376" height="376" rx="74" fill="#e3f6ef" stroke="#dce6df" stroke-width="5"/>
+    <path d="M164 128v256" fill="none" stroke="#10261f" stroke-width="58" stroke-linecap="round"/>
+    <path d="M344 130 192 256l166 128" fill="none" stroke="#10261f" stroke-width="58" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M119 386h275" fill="none" stroke="#d99a31" stroke-width="22" stroke-linecap="round"/>
+    <circle cx="384" cy="384" r="17" fill="#37bea0"/>
+  </g>
+  <text x="480" y="390" fill="#10261f" font-family="Arial, Helvetica, sans-serif" font-size="96" font-weight="900">Kanawha</text>
+  <text x="480" y="492" fill="#10261f" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="900">Crawlspace Co.</text>
+  <path d="M486 540h560" stroke="#d99a31" stroke-width="10" stroke-linecap="round"/>
+  <text x="486" y="615" fill="#29483e" font-family="Arial, Helvetica, sans-serif" font-size="35" font-weight="700">Crawlspace encapsulation in Charleston, WV</text>
+  <text x="486" y="664" fill="#41675d" font-family="Arial, Helvetica, sans-serif" font-size="30" font-weight="700">Serving Kanawha County and the surrounding valley communities</text>
+</svg>

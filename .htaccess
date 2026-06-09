@@ -1,0 +1,10 @@
+DirectoryIndex index.html
+RewriteEngine On
+RewriteCond %{THE_REQUEST} /index\.html [NC]
+RewriteRule ^index\.html$ / [R=301,L]
+
+RedirectMatch 404 ^/(city_template\.html|scripts|research|reports)(/|$)
+
+<FilesMatch "^(launch-brief|launch-status)\.json$|^generate_cities\.py$|^README\.md$">
+  Require all denied
+</FilesMatch>

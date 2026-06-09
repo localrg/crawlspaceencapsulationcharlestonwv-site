@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /thank-you.html
+Disallow: /city_template.html
+
+Sitemap: https://crawlspaceencapsulationcharlestonwv.com/sitemap.xml

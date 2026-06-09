@@ -1,0 +1,8 @@
+.DS_Store
+*.log
+launch-*.json
+research/
+reports/
+scripts/
+brand-assets/previews/
+social-assets/previews/
